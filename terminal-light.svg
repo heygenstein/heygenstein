@@ -30,10 +30,10 @@ text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328
 <text id="o1" class="o f" x="24" y="136">software × automation</text>
 <text x="24" y="160"><tspan class="p">$</tspan> ls ./projects</text>
 <rect class="k" id="k2" x="38.86" y="144" width="122" height="22"/>
-<text id="o2" class="d f" x="24" y="184">desktop-apps/  automation-tools/</text>
+<text id="o2" class="d f" x="24" y="184">cube-guide/  3d-printer-inventory/  ...</text>
 <text x="24" y="208"><tspan class="p">$</tspan> cat about.txt</text>
 <rect class="k" id="k3" x="38.86" y="192" width="122" height="22"/>
-<text id="o3" class="o f" x="24" y="232">I build practical tools that solve everyday problems</text>
+<text id="o3" class="o f" x="24" y="232">engineer by degree, developer by habit</text>
 <text x="24" y="256"><tspan class="p">$</tspan> echo $MOTTO</text>
 <rect class="k" id="k4" x="38.86" y="240" width="105" height="22"/>
 <text id="o4" class="o f" x="24" y="280">code. automate. improve.</text>
