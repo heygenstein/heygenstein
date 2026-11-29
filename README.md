@@ -1,9 +1,9 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="banner-light.gif" /><img src="banner-dark.gif" alt="Emir Kara: Electrical and Electronics Engineer, Software, Automation. An ordinary engineer with dreams and goals." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="banner-light.gif?v=7195b9cd" /><img src="banner-dark.gif?v=3d45227a" alt="Emir Kara: Electrical and Electronics Engineer, Software, Automation. An ordinary engineer with dreams and goals." /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="terminal-light.svg" /><img src="terminal-dark.svg" alt="whoami: Emir Kara, electrical and electronics engineer" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="terminal-light.svg?v=5f442bc6" /><img src="terminal-dark.svg?v=9c432c62" alt="whoami: Emir Kara, electrical and electronics engineer" /></picture>
 </p>
 
 <p align="center">
@@ -18,6 +18,6 @@
 ### Projects
 
 <p align="center">
-  <a href="https://github.com/heygenstein/3DPrinterInventory"><picture><source media="(prefers-color-scheme: light)" srcset="cards/inventory-light.svg" /><img src="cards/inventory-dark.svg" alt="3D Printer Inventory" width="98.6%" /></picture></a>
-  <a href="https://github.com/heygenstein/CubeGuide"><picture><source media="(prefers-color-scheme: light)" srcset="cards/cube-light.svg" /><img src="cards/cube-dark.svg" alt="CubeGuide" width="98.6%" /></picture></a>
+  <a href="https://github.com/heygenstein/3DPrinterInventory"><picture><source media="(prefers-color-scheme: light)" srcset="cards/inventory-light.svg?v=00f4950c" /><img src="cards/inventory-dark.svg?v=63db4ed6" alt="3D Printer Inventory" width="98.6%" /></picture></a>
+  <a href="https://github.com/heygenstein/CubeGuide"><picture><source media="(prefers-color-scheme: light)" srcset="cards/cube-light.svg?v=5fc74309" /><img src="cards/cube-dark.svg?v=3c9aeb84" alt="CubeGuide" width="98.6%" /></picture></a>
 </p>
