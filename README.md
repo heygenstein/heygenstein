@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="banner-light.gif?v=7195b9cd" /><img src="banner-dark.gif?v=3d45227a" alt="Emir Kara: Electrical and Electronics Engineer, Software, Automation. An ordinary engineer with dreams and goals." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="banner-light.gif?v=1894515d" /><img src="banner-dark.gif?v=00c26d01" alt="Emir Kara: Electrical and Electronics Engineer, Software, Automation. An ordinary engineer with dreams and goals." /></picture>
 </p>
 
 <p align="center">
