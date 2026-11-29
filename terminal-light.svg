@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="332" viewBox="0 0 760 332" role="img" aria-label="whoami terminal">
+<style>
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328;white-space:pre}
+.p{fill:#1a7f37} .o{fill:#0f766e} .d{fill:#0969da} .t{fill:#59636e;font-size:12px}
+.k{fill:#f6f8fa}
+.f{opacity:0;animation:fade .3s forwards}
+.cur{fill:#1a7f37;animation:blink 1s steps(1) infinite}
+@keyframes type{to{transform:translateX(760px)}}
+@keyframes fade{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+#k0{animation:type 0.27s steps(6) 0.60s forwards}
+#o0{animation-delay:1.12s}
+#k1{animation:type 0.58s steps(13) 1.62s forwards}
+#o1{animation-delay:2.45s}
+#k2{animation:type 0.58s steps(13) 2.95s forwards}
+#o2{animation-delay:3.78s}
+#k3{animation:type 0.58s steps(13) 4.28s forwards}
+#o3{animation-delay:5.11s}
+#k4{animation:type 0.49s steps(11) 5.61s forwards}
+#o4{animation-delay:6.35s}
+</style>
+<rect x=".5" y=".5" width="759" height="331" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<text class="t" x="380" y="24" text-anchor="middle">emir@turkey: ~</text>
+<text x="24" y="64"><tspan class="p">$</tspan> whoami</text>
+<rect class="k" id="k0" x="38.86" y="48" width="63" height="22"/>
+<text id="o0" class="o f" x="24" y="88">emir kara: electrical &amp; electronics engineer</text>
+<text x="24" y="112"><tspan class="p">$</tspan> cat focus.txt</text>
+<rect class="k" id="k1" x="38.86" y="96" width="122" height="22"/>
+<text id="o1" class="o f" x="24" y="136">software × automation</text>
+<text x="24" y="160"><tspan class="p">$</tspan> ls ./projects</text>
+<rect class="k" id="k2" x="38.86" y="144" width="122" height="22"/>
+<text id="o2" class="d f" x="24" y="184">desktop-apps/  automation-tools/</text>
+<text x="24" y="208"><tspan class="p">$</tspan> cat about.txt</text>
+<rect class="k" id="k3" x="38.86" y="192" width="122" height="22"/>
+<text id="o3" class="o f" x="24" y="232">I build practical tools that solve everyday problems</text>
+<text x="24" y="256"><tspan class="p">$</tspan> echo $MOTTO</text>
+<rect class="k" id="k4" x="38.86" y="240" width="105" height="22"/>
+<text id="o4" class="o f" x="24" y="280">code. automate. improve.</text>
+<text class="f" style="animation-delay:6.85s" x="24" y="304"><tspan class="p">$</tspan> <tspan class="cur">▌</tspan></text>
+</svg>

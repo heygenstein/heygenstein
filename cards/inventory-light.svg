@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" role="img" aria-label="3D Printer Inventory">
+<rect x=".5" y=".5" width="899" height="289" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<circle cx="150" cy="102" r="32" fill="none" stroke="#d0d7de" stroke-width="12"/>
+<circle cx="150" cy="102" r="32" fill="none" stroke="#2dd4bf" stroke-width="12" stroke-dasharray="164.9 201.1" transform="rotate(-90 150 102)">
+<animate attributeName="stroke-dasharray" values="0 201.1;164.9 201.1" dur="1.4s"/></circle>
+<circle cx="150" cy="102" r="6" fill="#2dd4bf"/>
+<text x="150" y="164" text-anchor="middle" font-size="12" fill="#59636e">PLA</text><circle cx="350" cy="102" r="32" fill="none" stroke="#d0d7de" stroke-width="12"/>
+<circle cx="350" cy="102" r="32" fill="none" stroke="#60a5fa" stroke-width="12" stroke-dasharray="110.6 201.1" transform="rotate(-90 350 102)">
+<animate attributeName="stroke-dasharray" values="0 201.1;110.6 201.1" dur="1.4s"/></circle>
+<circle cx="350" cy="102" r="6" fill="#60a5fa"/>
+<text x="350" y="164" text-anchor="middle" font-size="12" fill="#59636e">PETG</text><circle cx="550" cy="102" r="32" fill="none" stroke="#d0d7de" stroke-width="12"/>
+<circle cx="550" cy="102" r="32" fill="none" stroke="#f59e0b" stroke-width="12" stroke-dasharray="68.4 201.1" transform="rotate(-90 550 102)">
+<animate attributeName="stroke-dasharray" values="0 201.1;68.4 201.1" dur="1.4s"/></circle>
+<circle cx="550" cy="102" r="6" fill="#f59e0b"/>
+<text x="550" y="164" text-anchor="middle" font-size="12" fill="#59636e">ABS</text><circle cx="750" cy="102" r="32" fill="none" stroke="#d0d7de" stroke-width="12"/>
+<circle cx="750" cy="102" r="32" fill="none" stroke="#f43f5e" stroke-width="12" stroke-dasharray="28.1 201.1" transform="rotate(-90 750 102)">
+<animate attributeName="stroke-dasharray" values="0 201.1;28.1 201.1" dur="1.4s"/></circle>
+<circle cx="750" cy="102" r="6" fill="#f43f5e"/>
+<text x="750" y="164" text-anchor="middle" font-size="12" fill="#59636e">TPU</text><line x1="0" y1="190" x2="900" y2="190" stroke="#d0d7de"/>
+<text x="20" y="224" font-size="21" font-weight="bold" fill="#0f766e">3D Printer Inventory</text>
+<text x="20" y="250" font-size="13" fill="#1f2328">Keeps track of filament spools, models and print jobs</text>
+<text x="20" y="272" font-size="12" fill="#0969da">Desktop app · see what is left, what it cost, what worked</text>
+</svg>
