@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="terminal-light.svg?v=5f442bc6" /><img src="terminal-dark.svg?v=9c432c62" alt="whoami: Emir Kara, electrical and electronics engineer" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="terminal-light.svg?v=1e753e01" /><img src="terminal-dark.svg?v=b817b0d2" alt="whoami: Emir Kara, electrical and electronics engineer" /></picture>
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
 ### Projects
 
 <p align="center">
+  <a href="https://github.com/heygenstein/FinanceManager"><picture><source media="(prefers-color-scheme: light)" srcset="cards/finance-light.svg?v=d06621c4" /><img src="cards/finance-dark.svg?v=6cfa90ed" alt="FinanceManager" width="98.6%" /></picture></a>
   <a href="https://github.com/heygenstein/3DPrinterInventory"><picture><source media="(prefers-color-scheme: light)" srcset="cards/inventory-light.svg?v=00f4950c" /><img src="cards/inventory-dark.svg?v=63db4ed6" alt="3D Printer Inventory" width="98.6%" /></picture></a>
   <a href="https://github.com/heygenstein/CubeGuide"><picture><source media="(prefers-color-scheme: light)" srcset="cards/cube-light.svg?v=46557518" /><img src="cards/cube-dark.svg?v=3c9aeb84" alt="CubeGuide" width="98.6%" /></picture></a>
 </p>

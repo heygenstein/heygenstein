@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" role="img" aria-label="FinanceManager">
+<rect x=".5" y=".5" width="899" height="289" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<defs><pattern id="hatch-dark" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#f85149" stroke-width="1.4"/></pattern></defs>
+<line x1="460" y1="170" x2="870" y2="170" stroke="#e6edf3"/><text x="40" y="66" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="bold" fill="#e6edf3">Sabah Bülteni</text>
+<line x1="40" y1="80" x2="400" y2="80" stroke="#e6edf3"/><line x1="40" y1="84" x2="400" y2="84" stroke="#e6edf3"/>
+<text x="40" y="108" font-size="12" fill="#8b949e">BIST 100 <tspan fill="#3fb950">▲ 1.79%</tspan>   USD/TRY 50.83   GOLD <tspan fill="#f85149">▼ 0.97%</tspan></text>
+<text x="40" y="134" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="13" fill="#8b949e">Markets, KAP disclosures and IPOs, every morning.</text>
+<text x="40" y="160" font-size="11" fill="#79c0ff">KAP · TCMB · SPK · Yahoo Finance</text><rect x="470" y="104" width="22" height="66" fill="url(#hatch-dark)" stroke="#f85149" stroke-width="1"/><rect x="534" y="83.60000000000001" width="22" height="86.39999999999999" fill="url(#hatch-dark)" stroke="#f85149" stroke-width="1"/><rect x="598" y="112.4" width="22" height="57.599999999999994" fill="url(#hatch-dark)" stroke="#f85149" stroke-width="1"/><rect x="662" y="74" width="22" height="96" fill="url(#hatch-dark)" stroke="#f85149" stroke-width="1"/><rect x="726" y="95.6" width="22" height="74.4" fill="url(#hatch-dark)" stroke="#f85149" stroke-width="1"/><rect x="790" y="62" width="22" height="108" fill="url(#hatch-dark)" stroke="#f85149" stroke-width="1"/><path d="M470,120 L520,104 L570,112 L620,82 L670,92 L720,66 L770,74 L820,48 L860,54" fill="none" stroke="#2dd4bf" stroke-width="2.5" stroke-dasharray="520" stroke-dashoffset="520">
+<animate attributeName="stroke-dashoffset" values="520;0;0" keyTimes="0;0.6;1" dur="4s" repeatCount="indefinite"/></path><line x1="0" y1="190" x2="900" y2="190" stroke="#30363d"/>
+<text x="20" y="224" font-size="21" font-weight="bold" fill="#2dd4bf">FinanceManager</text>
+<text x="20" y="250" font-size="13" fill="#e6edf3">A personal morning finance newspaper: markets, KAP, IPOs and a ledger</text>
+<text x="20" y="272" font-size="12" fill="#79c0ff">Web app · .NET 10 API, React, PostgreSQL · free data sources only</text>
+</svg>
